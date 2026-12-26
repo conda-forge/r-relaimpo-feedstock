@@ -3,7 +3,7 @@
 
 package:
   name: r-relaimpo
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4a1b3e78305447016eb8d0186b9cafe6e2f37b35da3ea534980215d8a7b96090
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
